@@ -4,4 +4,4 @@
 
 # Golden Hour Orchard
 
-A small-batch DIY perfume recipe inspired by J'adore's public notes, written as an original inspired-by blend. It gives drop counts for every top, heart, and base note in a 10 ml bottle, with base-to-top mixing order, a 14-day maceration, a day-7 adjustment tip, and a patch-test note. Run `python3 main.py` to write the recipe to `$OUTPUT_DIR/entry.txt` (default `/output/entry.txt`).
+Writes the entry text to entry.txt in OUTPUT_DIR (default /output).

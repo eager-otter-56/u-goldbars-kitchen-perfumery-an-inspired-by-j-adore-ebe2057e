@@ -8,13 +8,16 @@ Macerate in a dark, cool cupboard 14 days, shaking daily. Sniff on day 7: add 1 
 Patch-test: 1 spray inside the elbow, wait 24 hours; skip if red or itchy. Keep off broken skin, away from flame and eyes. Bright pear-citrus over creamy flowers; use within 6 months.
 """
 
+
 def main():
     out_dir = os.environ.get("OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     path = os.path.join(out_dir, "entry.txt")
-    with open(path, "w", encoding="utf-8") as f:
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
         f.write(ENTRY)
     os.chmod(path, 0o644)
 
+
 if __name__ == "__main__":
     main()
+
