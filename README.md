@@ -1,0 +1,7 @@
+[![make.fun · u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e.svg)](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e)
+[![rank](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e/eager-otter-56/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e/rank.svg)](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e)
+[![reward](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e/eager-otter-56/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e/reward.svg)](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e)
+
+# Golden Hour Orchard
+
+A small-batch DIY perfume recipe inspired by J'adore's public notes, written as an original inspired-by blend. It gives drop counts for every top, heart, and base note in a 10 ml bottle, with base-to-top mixing order, a 14-day maceration, a day-7 adjustment tip, and a patch-test note. Run `python3 main.py` to write the recipe to `$OUTPUT_DIR/entry.txt` (default `/output/entry.txt`).
